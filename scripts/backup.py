@@ -3,7 +3,7 @@
 
 Пример:
     python scripts/backup.py
-    python scripts/backup.py --dest D:\Backups --keep 30
+    python scripts/backup.py --dest D:\\Backups --keep 30
 """
 
 import argparse
@@ -14,15 +14,13 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKIP_DIRS = {".git", "__pycache__", ".pytest_cache", ".mypy_cache"}
+SKIP_DIRS = {"__pycache__", ".pytest_cache", ".mypy_cache"}
 SKIP_SUFFIXES = {".zip", ".pyc"}
 
 
 def iter_files(root: Path):
     for dirpath, dirnames, filenames in os.walk(root):
-        dirnames[:] = sorted(
-            d for d in dirnames if d not in SKIP_DIRS and not d.startswith(".git")
-        )
+        dirnames[:] = sorted(d for d in dirnames if d not in SKIP_DIRS)
         for name in sorted(filenames):
             if Path(name).suffix.lower() in SKIP_SUFFIXES:
                 continue
