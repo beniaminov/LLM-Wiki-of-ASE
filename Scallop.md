@@ -2,6 +2,7 @@
 type: article-card
 arxiv: "2304.04812"
 title: "Scallop: язык нейросимволического программирования (Scallop: A Language for Neurosymbolic Programming)"
+aliases: ["Scallop: A Language for Neurosymbolic Programming"]
 authors: ["Ziyang Li", "Jiani Huang", "Mayur Naik"]
 year: 2023
 source_pdf: sources/2304.04812.pdf

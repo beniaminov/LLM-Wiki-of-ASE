@@ -2,6 +2,7 @@
 type: article-card
 arxiv: "2105.05330"
 title: "Нейросимволический ИИ: текущие тренды (Neuro-Symbolic Artificial Intelligence: Current Trends)"
+aliases: ["Neuro-Symbolic Artificial Intelligence: Current Trends"]
 authors: ["Md Kamruzzaman Sarker", "Lu Zhou", "Aaron Eberhart", "Pascal Hitzler"]
 year: 2021
 source_pdf: sources/2105.05330.pdf

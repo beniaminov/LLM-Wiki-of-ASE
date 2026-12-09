@@ -74,7 +74,7 @@ class ContentQualityTests(unittest.TestCase):
         for rel_path, fm, _ in cards:
             missing = [
                 key
-                for key in ("arxiv", "title", "authors", "year", "source_pdf", "tags")
+                for key in ("arxiv", "title", "aliases", "authors", "year", "source_pdf", "tags")
                 if not fm.get(key)
             ]
             if missing:
@@ -103,12 +103,29 @@ class ContentQualityTests(unittest.TestCase):
                 elif not all(isinstance(a, str) and a.strip() for a in authors):
                     failures.append(f"{rel_path}: авторы должны быть непустыми строками")
 
+            try:
+                aliases = json.loads(fm["aliases"])
+            except json.JSONDecodeError:
+                failures.append(f"{rel_path}: aliases должен быть JSON-массивом")
+            else:
+                if not isinstance(aliases, list) or not aliases:
+                    failures.append(f"{rel_path}: aliases должен быть непустым массивом")
+                elif not all(isinstance(a, str) and a.strip() for a in aliases):
+                    failures.append(f"{rel_path}: aliases должны быть непустыми строками")
+
             if not re.fullmatch(r"\d{4}", unquote(fm["year"])):
                 failures.append(f"{rel_path}: year должен состоять из 4 цифр")
 
             tags = fm["tags"].strip()
             if not (tags.startswith("[") and tags.endswith("]") and tags[1:-1].strip()):
                 failures.append(f"{rel_path}: tags должен быть непустым списком")
+            else:
+                for tag in (item.strip() for item in tags[1:-1].split(",")):
+                    if tag and not re.fullmatch(r"[^\W\d][\w/-]*", tag, re.UNICODE):
+                        failures.append(
+                            f"{rel_path}: недопустимый тег Obsidian '{tag}' "
+                            "(разрешены буквы, цифры, _, - и /)"
+                        )
 
             h1 = [line for line in _.splitlines() if line.startswith("# ")]
             if not h1:

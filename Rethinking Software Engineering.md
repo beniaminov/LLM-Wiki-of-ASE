@@ -2,6 +2,7 @@
 type: article-card
 arxiv: "2604.10599"
 title: "Переосмысление программной инженерии для агентных ИИ-систем (Rethinking Software Engineering for Agentic AI Systems)"
+aliases: ["Rethinking Software Engineering for Agentic AI Systems"]
 authors: ["Mamdouh Alenezi"]
 year: 2026
 source_pdf: sources/2604.10599.pdf

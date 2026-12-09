@@ -71,7 +71,7 @@ readonly: true
 ### 3. Как подгружать новые статьи с arXiv.org (один раз, вручную)
 1. Скачайте PDF новой статьи с `arxiv.org` **вручную** и положите в `sources/` под именем `<arxiv-id>.pdf` (например, `sources/2605.12345.pdf`).
 2. Напишите агенту:
-   > *«Изучи локальный файл `sources/2605.12345.pdf`. Создай карточку статьи по образцу `SASE.md`: frontmatter `type: article-card`, `source_pdf: sources/2605.12345.pdf`, аннотация по PDF, ключевые идеи, связи. Добавь статью в `Catalog.md` и в оглавление `LLM_Wiki_Agentic_SE.md`. Внешние запросы к arxiv.org не выполняй».*
+   > *«Изучи локальный файл `sources/2605.12345.pdf`. Создай карточку статьи по образцу `SASE.md`: frontmatter `type: article-card`, `aliases` с оригинальным английским названием, `source_pdf: sources/2605.12345.pdf`, аннотация по PDF, ключевые идеи, связи. Добавь статью в `Catalog.md` и в оглавление `LLM_Wiki_Agentic_SE.md`. Внешние запросы к arxiv.org не выполняй».*
 3. Запустите тесты: `python -m unittest discover -s tests -v`.
 
 > [!note] Правило источников

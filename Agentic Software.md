@@ -2,6 +2,7 @@
 type: article-card
 arxiv: "2606.05608"
 title: "Агентное программное обеспечение: как ИИ-агенты перестраивают парадигму программного обеспечения (Agentic Software: How AI Agents Are Restructuring the Software Paradigm)"
+aliases: ["Agentic Software: How AI Agents Are Restructuring the Software Paradigm"]
 authors: ["Zhenfeng Cao"]
 year: 2026
 source_pdf: sources/2606.05608.pdf

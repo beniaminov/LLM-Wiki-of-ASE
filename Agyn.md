@@ -2,6 +2,7 @@
 type: article-card
 arxiv: "2602.01465"
 title: "Agyn: мультиагентная система для командной автономной программной инженерии (Agyn: A Multi-Agent System for Team-Based Autonomous Software Engineering)"
+aliases: ["Agyn: A Multi-Agent System for Team-Based Autonomous Software Engineering"]
 authors: ["Nikita Benkovich", "Vitalii Valkov"]
 year: 2026
 source_pdf: sources/2602.01465.pdf

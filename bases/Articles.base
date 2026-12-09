@@ -1,0 +1,105 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'type == "article-card"'
+
+properties:
+  title:
+    displayName: Название
+  authors:
+    displayName: Авторы
+  year:
+    displayName: Год
+  arxiv:
+    displayName: arXiv
+  tags:
+    displayName: Теги
+  source_pdf:
+    displayName: Локальный PDF
+
+views:
+  - type: table
+    name: Все статьи
+    order:
+      - file.name
+      - year
+      - arxiv
+      - title
+      - authors
+      - tags
+    sort:
+      - property: year
+        direction: DESC
+      - property: file.name
+        direction: ASC
+
+  - type: table
+    name: По годам
+    groupBy:
+      property: year
+      direction: DESC
+    order:
+      - file.name
+      - year
+      - arxiv
+      - title
+      - authors
+      - tags
+    sort:
+      - property: file.name
+        direction: ASC
+
+  - type: table
+    name: Мультиагентные системы
+    filters:
+      and:
+        - 'file.hasTag("multi-agent")'
+    order:
+      - file.name
+      - year
+      - arxiv
+      - tags
+    sort:
+      - property: year
+        direction: DESC
+
+  - type: table
+    name: Эмпирика и оценка
+    filters:
+      or:
+        - 'file.hasTag("evaluation")'
+        - 'file.hasTag("empirical")'
+        - 'file.hasTag("dataset")'
+    order:
+      - file.name
+      - year
+      - arxiv
+      - tags
+    sort:
+      - property: year
+        direction: DESC
+
+  - type: table
+    name: Нейросимволический слой
+    filters:
+      and:
+        - 'file.hasTag("neurosymbolic")'
+    order:
+      - file.name
+      - year
+      - arxiv
+      - tags
+    sort:
+      - property: year
+        direction: ASC
+
+  - type: cards
+    name: Карточки
+    order:
+      - file.name
+      - title
+      - year
+      - tags
+    sort:
+      - property: year
+        direction: DESC

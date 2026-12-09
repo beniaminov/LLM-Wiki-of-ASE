@@ -2,6 +2,7 @@
 type: article-card
 arxiv: "2601.09822"
 title: "Агентные системы на основе LLM для программной инженерии: вызовы и возможности (LLM-Based Agentic Systems for Software Engineering: Challenges and Opportunities)"
+aliases: ["LLM-Based Agentic Systems for Software Engineering: Challenges and Opportunities"]
 authors: ["Yongjian Tang", "Thomas Runkler"]
 year: 2026
 source_pdf: sources/2601.09822.pdf

@@ -2,6 +2,7 @@
 type: article-card
 arxiv: "2012.05876"
 title: "Нейросимволический ИИ: третья волна (Neurosymbolic AI: The 3rd Wave)"
+aliases: ["Neurosymbolic AI: The 3rd Wave"]
 authors: ["Artur d'Avila Garcez", "Luís C. Lamb"]
 year: 2020
 source_pdf: sources/2012.05876.pdf

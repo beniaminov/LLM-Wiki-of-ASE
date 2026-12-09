@@ -2,6 +2,7 @@
 type: article-card
 arxiv: "2604.15468"
 title: "Полуисполняемый стек: агентная программная инженерия и расширение границ программной инженерии (The Semi-Executable Stack: Agentic Software Engineering and the Expanding Scope of SE)"
+aliases: ["The Semi-Executable Stack: Agentic Software Engineering and the Expanding Scope of SE"]
 authors: ["Robert Feldt", "Per Lenberg", "Julian Frattini", "Dhasarathy Parthasarathy"]
 year: 2026
 source_pdf: sources/2604.15468.pdf

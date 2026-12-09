@@ -2,6 +2,7 @@
 type: article-card
 arxiv: "2604.27264"
 title: "Самоэволюционирующие программные агенты (Self-Evolving Software Agents)"
+aliases: ["Self-Evolving Software Agents"]
 authors: ["Marco Robol", "Paolo Giorgini"]
 year: 2026
 source_pdf: sources/2604.27264.pdf

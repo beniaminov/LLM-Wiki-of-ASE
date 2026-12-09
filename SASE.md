@@ -2,10 +2,11 @@
 type: article-card
 arxiv: "2509.06216"
 title: "Агентная программная инженерия: фундаментальные столпы и дорожная карта исследований (Agentic Software Engineering: Foundational Pillars and a Research Roadmap)"
+aliases: ["Agentic Software Engineering: Foundational Pillars and a Research Roadmap"]
 authors: ["Ahmed E. Hassan", "Hao Li", "Dayi Lin", "Bram Adams", "Tse-Hsun Chen", "Yutaro Kashiwa", "Dong Qiu"]
 year: 2025
 source_pdf: sources/2509.06216.pdf
-tags: [ASE, SASE, roadmap, SE-3.0]
+tags: [ASE, SASE, roadmap, SE3]
 ---
 
 # Агентная программная инженерия: фундаментальные столпы и дорожная карта исследований

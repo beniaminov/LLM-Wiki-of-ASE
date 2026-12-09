@@ -2,6 +2,7 @@
 type: article-card
 arxiv: "2507.15003"
 title: "Восхождение ИИ-тиммейтов в программной инженерии (SE) 3.0: как автономные кодирующие агенты меняют программную инженерию (The Rise of AI Teammates in Software Engineering (SE) 3.0: How Autonomous Coding Agents Are Reshaping Software Engineering)"
+aliases: ["The Rise of AI Teammates in Software Engineering (SE) 3.0: How Autonomous Coding Agents Are Reshaping Software Engineering"]
 authors: ["Hao Li", "Haoxiang Zhang", "Ahmed E. Hassan"]
 year: 2025
 source_pdf: sources/2507.15003.pdf

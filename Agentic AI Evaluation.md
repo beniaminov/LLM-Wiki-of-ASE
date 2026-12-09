@@ -2,6 +2,7 @@
 type: article-card
 arxiv: "2604.01437"
 title: "Воспроизводимая, объяснимая и эффективная оценка агентного ИИ в программной инженерии (Reproducible, Explainable, and Effective Evaluations of Agentic AI for Software Engineering)"
+aliases: ["Reproducible, Explainable, and Effective Evaluations of Agentic AI for Software Engineering"]
 authors: ["Jingyue Li", "André Storhaug"]
 year: 2026
 source_pdf: sources/2604.01437.pdf

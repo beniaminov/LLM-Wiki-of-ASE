@@ -2,6 +2,7 @@
 type: article-card
 arxiv: "2608.25174"
 title: "Модельно-ориентированная агентная программная инженерия (Model-Based Agentic Software Engineering)"
+aliases: ["Model-Based Agentic Software Engineering"]
 authors: ["James C. Davis", "Kelechi G. Kalu", "Huiyun Peng", "Parth Vinod Patil"]
 year: 2026
 source_pdf: sources/2608.25174.pdf
