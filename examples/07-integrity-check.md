@@ -23,7 +23,7 @@ readonly: true
 Проверь целостность базы LLM_Wiki_ASE. Область: {{область}}.
 
 Шаги:
-1. Запусти тесты: python -m unittest discover -s tests -v. Ожидается OK, 19 тестов (13 целостности + 6 шаблонов).
+1. Запусти тесты: python -m unittest discover -s tests -v. Ожидается OK, 25 тестов (13 целостности + 6 шаблонов + 6 качества контента).
 2. Проверь битые wikilinks, якорные ссылки вида «Заметка#Раздел» и локальные markdown-ссылки.
 3. Проверь соответствие: каждый PDF в sources/ имеет ровно одну карточку (type: article-card), и наоборот.
 4. Проверь, что для служебных файлов (Readme, Agents, doc/Project, тесты) карточек нет.
@@ -69,7 +69,7 @@ python -m unittest discover -s tests -v
 **Результат (фактический запуск):**
 
 ```text
-Ran 19 tests in 0.04s
+Ran 25 tests in 0.04s
 OK
 ```
 

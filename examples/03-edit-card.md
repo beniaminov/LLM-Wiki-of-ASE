@@ -36,7 +36,7 @@ readonly: false
 Формат результата:
 - Что добавлено (2–5 пунктов) с указанием источника.
 - Diff или список изменённых строк.
-- Команда проверки: python -m unittest discover -s tests -v (ожидается OK, 19 тестов).
+- Команда проверки: python -m unittest discover -s tests -v (ожидается OK, 25 тестов).
 ```
 
 ## Ожидаемый результат
@@ -71,4 +71,4 @@ readonly: false
 - **Technical debt awareness:** агент не моделирует долгосрочную стоимость своих проектных решений.
 - **Verification fidelity:** агент может пройти тесты, но внести семантическую ошибку, проявляющуюся на новых входах.
 
-**Проверка:** `python -m unittest discover -s tests -v` → `Ran 19 tests ... OK`. Источник — `sources/2606.05608.pdf`, стр. 9–10.
+**Проверка:** `python -m unittest discover -s tests -v` → `Ran 25 tests ... OK`. Источник — `sources/2606.05608.pdf`, стр. 9–10.

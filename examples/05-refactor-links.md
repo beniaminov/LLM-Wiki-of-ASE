@@ -65,7 +65,7 @@ readonly: false
 - Файл переименован.
 - Обновлены ссылки в `LLM_Wiki_Agentic_SE.md`, `Catalog.md`, `Agyn.md`, `SASE.md` и `Glossary.md`.
 - Поиск старого имени не находит wikilinks.
-- `python -m unittest discover -s tests -v` → `Ran 19 tests ... OK`.
+- `python -m unittest discover -s tests -v` → `Ran 25 tests ... OK`.
 
 **Команда проверки:**
 

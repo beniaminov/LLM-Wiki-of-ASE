@@ -17,7 +17,7 @@ tags: [examples, verification]
 | 4 | Добавление статьи ([04-add-article.md](04-add-article.md)) | запись | Песочница: удаление и пересоздание `Agyn.md` по PDF | Карточка восстановлена, тесты OK |
 | 5 | Переименование ([05-refactor-links.md](05-refactor-links.md)) | запись | Песочница: переименование `LLM Agentic Systems` | Ссылки обновлены, тесты OK |
 | 6 | Критический аудит ([06-audit.md](06-audit.md)) | чтение | Сверка вердикта и чисел с PDF `2602.01465`, `2507.15003`, `2604.01437` | Вердикт обоснован |
-| 7 | Целостность ([07-integrity-check.md](07-integrity-check.md)) | проверка | Фактический запуск тестов | 19 тестов, OK |
+| 7 | Целостность ([07-integrity-check.md](07-integrity-check.md)) | проверка | Фактический запуск тестов | 25 тестов, OK |
 
 ## 1. Вопрос по базе
 
@@ -44,14 +44,14 @@ tags: [examples, verification]
 - **Песочница:** `C:\Users\ebeni\AppData\Local\Temp\opencode\wiki-sandbox` (копия хранилища).
 - **Сценарий:** удалён `Agyn.md`, затем карточка создана заново по шаблону из `sources/2602.01465.pdf`.
 - **Результат:** frontmatter (`type`, `arxiv`, `title`, `authors`, `year`, `source_pdf`, `tags`) корректен; строка в `Catalog.md` и ссылка в хабе уже присутствовали; роли и метрика 72.2% совпадают с PDF.
-- **Тесты в песочнице:** `Ran 19 tests ... OK`.
+- **Тесты в песочнице:** `Ran 25 tests ... OK`.
 
 ## 5. Переименование и ссылки (песочница)
 
 - **Сценарий:** `LLM Agentic Systems.md` → `LLM Agentic Systems Survey.md`.
 - **Обновлено:** `Agyn.md`, `Catalog.md`, `LLM_Wiki_Agentic_SE.md`, `Readme.md`.
 - **Результат:** ссылок на старое имя не осталось; `Catalog.md` и оглавление хаба указывают на новое имя.
-- **Тесты в песочнице:** `Ran 19 tests ... OK`.
+- **Тесты в песочнице:** `Ran 25 tests ... OK`.
 
 > [!note] Побочный результат
 > Проверка переименования выявила, что чтение frontmatter не учитывало BOM в начале файла. Это исправлено в `tests/test_check_vault.py` (`lstrip("\ufeff")`), после чего песочница прошла тесты.
@@ -72,7 +72,7 @@ cd D:\LLM_Wiki_ASE
 python -m unittest discover -s tests -v
 ```
 
-- **Результат:** `Ran 19 tests ... OK` — 13 проверок целостности (`test_check_vault.py`) и 6 проверок шаблонов (`test_examples.py`).
+- **Результат:** `Ran 25 tests ... OK` — 13 проверок целостности (`test_check_vault.py`), 6 проверок шаблонов (`test_examples.py`) и 6 проверок качества контента (`test_content_quality.py`).
 - **Устаревшие термины:** встречаются только в пояснениях «было → стало» (`doc/Project.md`, `Benchmarks.md`, `SASE.md`); действующие карточки используют `trust and utility gap`, `constraints/sensors/validators/gates`, `SE 1.0–5.0`.
 - **Ссылки на arxiv.org:** не найдены.
 
