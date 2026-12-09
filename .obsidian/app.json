@@ -1,0 +1,13 @@
+{
+  "spellcheck": false,
+  "userIgnoreFilters": [
+    "Readme.md",
+    "Agents.md",
+    "Catalog.md",
+    "Benchmarks.md",
+    "Glossary.md",
+    "Installation.md",
+    "LLM_Wiki_Agentic_SE.md",
+    "doc/Project.md"
+  ]
+}

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Obsidian: состояние рабочего пространства и бинарные плагины
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+.obsidian/cache/
+
+# Copilot: кэш и приватная история диалогов
+.copilot/
+copilot/copilot-conversations/
+
+# OpenCode: копия скиллов, источник — copilot/skills
+.opencode/
+
+# Резервные копии и системный мусор
+*.zip
+Thumbs.db
+Desktop.ini
+.DS_Store

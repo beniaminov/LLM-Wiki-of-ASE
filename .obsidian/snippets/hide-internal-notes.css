@@ -1,0 +1,14 @@
+/* Скрывает служебные (internal) заметки в проводнике Obsidian.
+   Файлы остаются доступны агенту по пути и не удаляются.
+   Чтобы временно показать их для обслуживания — отключите сниппет
+   в Настройки → Внешний вид → CSS-сниппеты. */
+.nav-file-title[data-path="Readme.md"],
+.nav-file-title[data-path="Agents.md"],
+.nav-file-title[data-path="Catalog.md"],
+.nav-file-title[data-path="Benchmarks.md"],
+.nav-file-title[data-path="Glossary.md"],
+.nav-file-title[data-path="Installation.md"],
+.nav-file-title[data-path="LLM_Wiki_Agentic_SE.md"],
+.nav-file-title[data-path="doc/Project.md"] {
+  display: none !important;
+}
